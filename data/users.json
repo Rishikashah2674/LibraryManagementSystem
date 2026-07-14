@@ -1,0 +1,112 @@
+[
+  {
+    "userId": "U001",
+    "name": "Aarav Patel",
+    "email": "aarav.patel@example.com",
+    "phone": "9876543210",
+    "membershipType": "Student",
+    "department": "Computer Science",
+    "address": "Ahmedabad, Gujarat",
+    "joinedOn": "2025-01-15",
+    "booksIssued": 2
+  },
+  {
+    "userId": "U002",
+    "name": "Diya Shah",
+    "email": "diya.shah@example.com",
+    "phone": "9876543211",
+    "membershipType": "Student",
+    "department": "Information Technology",
+    "address": "Surat, Gujarat",
+    "joinedOn": "2025-02-10",
+    "booksIssued": 1
+  },
+  {
+    "userId": "U003",
+    "name": "Vivaan Mehta",
+    "email": "vivaan.mehta@example.com",
+    "phone": "9876543212",
+    "membershipType": "Faculty",
+    "department": "Mathematics",
+    "address": "Vadodara, Gujarat",
+    "joinedOn": "2024-11-05",
+    "booksIssued": 4
+  },
+  {
+    "userId": "U004",
+    "name": "Ananya Desai",
+    "email": "ananya.desai@example.com",
+    "phone": "9876543213",
+    "membershipType": "Student",
+    "department": "Electronics",
+    "address": "Rajkot, Gujarat",
+    "joinedOn": "2025-03-18",
+    "booksIssued": 0
+  },
+  {
+    "userId": "U005",
+    "name": "Rohan Joshi",
+    "email": "rohan.joshi@example.com",
+    "phone": "9876543214",
+    "membershipType": "Faculty",
+    "department": "Physics",
+    "address": "Bhavnagar, Gujarat",
+    "joinedOn": "2024-09-12",
+    "booksIssued": 3
+  },
+  {
+    "userId": "U006",
+    "name": "Priya Trivedi",
+    "email": "priya.trivedi@example.com",
+    "phone": "9876543215",
+    "membershipType": "Student",
+    "department": "Commerce",
+    "address": "Gandhinagar, Gujarat",
+    "joinedOn": "2025-04-20",
+    "booksIssued": 2
+  },
+  {
+    "userId": "U007",
+    "name": "Krish Modi",
+    "email": "krish.modi@example.com",
+    "phone": "9876543216",
+    "membershipType": "Student",
+    "department": "Mechanical Engineering",
+    "address": "Anand, Gujarat",
+    "joinedOn": "2025-05-02",
+    "booksIssued": 1
+  },
+  {
+    "userId": "U008",
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "phone": "9876543217",
+    "membershipType": "Faculty",
+    "department": "English",
+    "address": "Mumbai, Maharashtra",
+    "joinedOn": "2024-08-25",
+    "booksIssued": 5
+  },
+  {
+    "userId": "U009",
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "phone": "9876543218",
+    "membershipType": "Student",
+    "department": "Civil Engineering",
+    "address": "Jaipur, Rajasthan",
+    "joinedOn": "2025-01-28",
+    "booksIssued": 2
+  },
+  {
+    "userId": "U010",
+    "name": "Kavya Nair",
+    "email": "kavya.nair@example.com",
+    "phone": "9876543219",
+    "membershipType": "Student",
+    "department": "Business Administration",
+    "address": "Kochi, Kerala",
+    "joinedOn": "2025-06-10",
+    "booksIssued": 0
+  }
+]
